@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejemplo - border-radius</title>
+
+    <style>
+        body {
+            background: white;
+            margin: 50px;
+        }
+
+        #recuadro1 {
+            background-color: #ddd;
+            width: 200px;
+            padding: 10px;
+            margin-bottom: 20px;
+            border-radius: 20px;
+            box-shadow: -10px -5px 10px rgb(200, 120, 10);
+        }
+
+        #recuadro2 {
+            background-color: #e6da2b;
+            width: 200px;
+            padding: 10px;
+            margin-bottom: 20px;
+            border-radius: 20px 40px 50px 30px;
+            box-shadow: 10px 4px 10px rgba(120, 100, 10, 0.8);
+        }
+
+        #recuadro3 {
+            background-color: #220116;
+            color: white;
+            width: 200px;
+            padding: 10px;
+            margin-bottom: 20px;
+
+            border-top-left-radius: 20px;
+            border-top-right-radius: 40px;
+            border-bottom-right-radius: 50px;
+            border-bottom-left-radius: 30px;
+
+            box-shadow: 10px 6px 5px rgba(120, 100, 10, 0.8) inset;
+        }
+
+        #recuadro4 {
+            background-color: #e6da2b;
+            width: 200px;
+            padding: 10px;
+            margin-top: 20px;
+
+            border-radius: 20px 40px 50px 30px;
+            box-shadow: 0px 0px 10px rgba(119, 16, 83, 0.8);
+        }
+
+        .titulo {
+            color: azure;
+            text-shadow: -5px -5px 5px #a047ea;
+            transition: all 0.5s;
+        }
+
+        .titulo2 {
+            color: aqua;
+            text-shadow:
+                3px 3px 5px #e6da2b,
+                6px 6px 5px slateblue,
+                9px 9px 5px seagreen;
+        }
+
+        .titulo:hover {
+            color: lime;
+            font-size: 32px;
+            text-shadow: 10px 8px 10px rgba(120, 100, 10, 0.8);
+        }
+        #recuadro2:hover{
+opacity:2.5em; /* 1em = 16 px, 2em=32px, 2.5em= */
+        }
+    </style>
+</head>
+<body>
+
+    <div id="recuadro1">
+        <h3 class="titulo">Recuadro 1</h3>
+        <p>Podemos indicar un único valor que se asignará a los cuatro vértices.</p>
+    </div>
+
+    <div id="recuadro2">
+        <h3 class="titulo2">Recuadro 2</h3>
+        <p>Podemos indicar cuatro valores diferentes para cada vértice.</p>
+    </div>
+
+    <div id="recuadro3">
+        <h3>Recuadro 3</h3>
+        <p>También podemos usar distintos radios para cada esquina.</p>
+    </div>
+
+    <div id="recuadro4">
+        <h3>Recuadro 4</h3>
+        <p>Podemos aplicar una sombra difuminada alrededor del recuadro.</p>
+    </div>
+
+</body>
+</html>

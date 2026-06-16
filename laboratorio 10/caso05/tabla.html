@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es-PE">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CASO 05 - Tabla con Bordes Redondeados</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: Arial, sans-serif; padding: 40px; background: #f9f9f9; }
+        h2 { margin-bottom: 25px; color: #333; }
+
+        table.tabla-destacada {
+            border-collapse: separate;
+            border-spacing: 0;
+            border-radius: 12px;
+            overflow: hidden;
+            border: 2px solid #ccc;
+            min-width: 500px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+
+        table.tabla-destacada thead tr th {
+            padding: 16px 30px;
+            font-size: 1.1em;
+            font-weight: bold;
+            text-align: center;
+            background-color: #fff;
+            color: #333;
+            border-bottom: 2px solid #ccc;
+        }
+        table.tabla-destacada thead tr th:nth-child(3) {
+            background-color: #d4edda;
+            color: #155724;
+        }
+
+        table.tabla-destacada tbody tr td {
+            padding: 14px 30px;
+            text-align: center;
+            background-color: #fff;
+            border-bottom: 1px solid #e0e0e0;
+            font-size: 1.3em;
+        }
+        table.tabla-destacada tbody tr:nth-child(odd) td { background-color: #f5f5f5; }
+        table.tabla-destacada tbody tr td:nth-child(3) { background-color: #eaf5ec; }
+        table.tabla-destacada tbody tr:nth-child(odd) td:nth-child(3) { background-color: #d8f0dc; }
+
+        table.tabla-destacada tfoot tr td {
+            padding: 14px 30px;
+            text-align: center;
+            background-color: #fff;
+            font-size: 1.3em;
+        }
+        table.tabla-destacada tfoot tr td:nth-child(3) { background-color: #eaf5ec; }
+
+        .check { color: #28a745; font-weight: bold; }
+        .cross  { color: #dc3545; font-weight: bold; }
+    </style>
+</head>
+<body>
+    <h2>CASO N°05 - Tabla de Planes con Bordes Redondeados</h2>
+    <table class="tabla-destacada">
+        <thead>
+            <tr>
+                <th>Standard</th>
+                <th>Professional</th>
+                <th>Enterprise</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td><span class="check">&#10004;</span></td>
+                <td><span class="check">&#10004;</span></td>
+                <td><span class="check">&#10004;</span></td>
+            </tr>
+            <tr>
+                <td><span class="check">&#10004;</span></td>
+                <td><span class="check">&#10004;</span></td>
+                <td><span class="check">&#10004;</span></td>
+            </tr>
+            <tr>
+                <td><span class="cross">&#10008;</span></td>
+                <td><span class="check">&#10004;</span></td>
+                <td><span class="check">&#10004;</span></td>
+            </tr>
+            <tr>
+                <td><span class="cross">&#10008;</span></td>
+                <td><span class="cross">&#10008;</span></td>
+                <td><span class="check">&#10004;</span></td>
+            </tr>
+        </tbody>
+        <tfoot>
+            <tr>
+                <td><span class="cross">&#10008;</span></td>
+                <td><span class="cross">&#10008;</span></td>
+                <td><span class="check">&#10004;</span></td>
+            </tr>
+        </tfoot>
+    </table>
+</body>
+</html>

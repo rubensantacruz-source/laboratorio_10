@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es-PE">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CASO 06 - Contenedores con Desbordamiento y Sombras</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: Arial, sans-serif;
+            background: #f0f0f0;
+            padding: 30px;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0;
+        }
+        h2 {
+            width: 100%;
+            margin-bottom: 20px;
+            color: #333;
+        }
+
+        /* Estilos comunes a los tres divs */
+        #div1, #div2, #div3 {
+            margin: 18px;
+            padding: 8px;
+            width: 240px;
+            height: 300px;
+            border: 3px solid blue;
+            font-size: 0.9em;
+            line-height: 1em; /* se sobreescribe individualmente */
+            overflow: hidden;
+        }
+
+        /* DIV 1: ellipsis, line-height 105%, sombra roja sólida */
+        #div1 {
+            line-height: 1.05em;
+            overflow: hidden;
+            /* Para ellipsis en multilinea usamos -webkit-line-clamp */
+            display: -webkit-box;
+            -webkit-box-orient: vertical;
+            -webkit-line-clamp: 12;
+            text-overflow: ellipsis;
+        }
+        #div1 span {
+            font-size: 18px;
+            text-shadow: 3px 3px 0px red;
+        }
+
+        /* DIV 2: overflow hidden sin puntos, line-height 110%, sombra azul */
+        #div2 {
+            line-height: 1.10em;
+            overflow: hidden;
+            text-overflow: clip;
+            display: block;
+        }
+        #div2 span {
+            font-size: 18px;
+            text-shadow: -3px 3px 0px blue;
+        }
+
+        /* DIV 3: text-align justify, color #8B4513, line-height 120%, sombra verde difuminada */
+        #div3 {
+            text-align: justify;
+            color: #8B4513;
+            line-height: 1.20em;
+            overflow: hidden;
+        }
+        #div3 span {
+            font-size: 18px;
+            text-shadow: 0px 0px 12px rgba(0,200,0,0.9);
+        }
+    </style>
+</head>
+<body>
+    <h2>CASO N°06 - Tres Contenedores con Efectos de Texto</h2>
+
+    <div id="div1">
+        Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Aenean commodo ligula eget dolor.
+        <span>Aenean massa.</span>
+        Cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus.
+        Donec quam felis, ultricies nec, pellentesque eu, pretium quis, sem. Nulla consequat massa
+        quis enim. Donec pede justo, fringilla vel, aliquet nec, vulputate eget, arcu. In enim
+        justo, rhoncus ut, imperdiet a, venenatis vitae, justo. Nullam dictum felis eu pede
+        mollis pretium. Integer tincidunt. Cras dapibus. Vivamus elementum semper nisi.
+        Aenean vulputate eleifend tellus. Aenean leo ligula, porttitor eu, consequat vitae,
+        eleifend ac, enim.
+    </div>
+
+    <div id="div2">
+        Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Aenean commodo ligula eget dolor.
+        <span>Cum sociis natoque.</span>
+        Penatibus et magnis dis parturient montes, nascetur ridiculus mus. Donec quam felis,
+        ultricies nec, pellentesque eu, pretium quis, sem. Nulla consequat massa quis enim.
+        Donec pede justo, fringilla vel, aliquet nec, vulputate eget, arcu. In enim justo,
+        rhoncus ut, imperdiet a, venenatis vitae, justo. Nullam dictum felis eu pede mollis
+        pretium. Integer tincidunt. Cras dapibus. Vivamus elementum semper nisi.
+        Aenean vulputate eleifend tellus. Aenean leo ligula porttitor consequat vitae eleifend.
+    </div>
+
+    <div id="div3">
+        Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Aenean commodo ligula eget dolor.
+        <span>Aenean massa magna.</span>
+        Cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus.
+        Donec quam felis, ultricies nec, pellentesque eu, pretium quis, sem. Nulla consequat
+        massa quis enim. Donec pede justo, fringilla vel, aliquet nec, vulputate eget, arcu.
+        In enim justo, rhoncus ut, imperdiet a, venenatis vitae, justo. Nullam dictum felis
+        eu pede mollis pretium. Integer tincidunt. Cras dapibus vivamus elementum semper nisi.
+        Aenean vulputate eleifend tellus. Aenean leo ligula porttitor eu consequat vitae.
+    </div>
+</body>
+</html>

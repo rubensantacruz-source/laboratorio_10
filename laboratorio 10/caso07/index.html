@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es-PE">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CASO 07 - Fuente Lato desde Google Fonts</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Lato', sans-serif;
+            font-size: 18px;
+            background: #fafafa;
+            color: #333;
+            padding: 40px;
+            line-height: 1.7;
+        }
+
+        h1 {
+            font-family: 'Lato', sans-serif;
+            font-weight: 700;
+            font-size: 2.2em;
+            margin-bottom: 20px;
+            color: #1a1a2e;
+        }
+
+        h2 {
+            font-family: 'Lato', sans-serif;
+            font-weight: 300;
+            font-size: 1.5em;
+            margin: 20px 0 10px;
+            color: #16213e;
+        }
+
+        p {
+            font-family: 'Lato', sans-serif;
+            font-weight: 400;
+            margin-bottom: 15px;
+            color: #444;
+        }
+
+        .destacado {
+            font-weight: 700;
+            color: #0f3460;
+        }
+    </style>
+</head>
+<body>
+    <h1>CASO N°07 - Fuente Lato Aplicada al Documento</h1>
+    <h2>Subtítulo con peso ligero (300)</h2>
+    <p>
+        Este documento utiliza la fuente <span class="destacado">Lato</span> importada desde Google Fonts
+        mediante <code>@import</code>. La fuente Lato es una tipografía sans-serif de alta legibilidad,
+        ideal para interfaces web modernas.
+    </p>
+    <p>
+        La fuente se aplica a todo el contenido del sitio web: títulos, párrafos, encabezados y
+        cualquier otro elemento de texto. Se han cargado tres variantes de peso: 300 (ligero),
+        400 (normal) y 700 (negrita).
+    </p>
+    <h2>Ventajas de Google Fonts con @import</h2>
+    <p>
+        Al usar <span class="destacado">@import</span> en el CSS, no es necesario que el usuario
+        tenga la fuente instalada en su equipo. El navegador la descarga automáticamente
+        desde los servidores de Google, garantizando consistencia visual en todos los dispositivos.
+    </p>
+</body>
+</html>

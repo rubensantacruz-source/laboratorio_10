@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Laboratorio N°10 - Diseño Web CSS3</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #fff;
+            color: #000;
+            padding: 30px;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        header {
+            text-align: center;
+            border: 1px solid #000;
+            padding: 16px;
+            margin-bottom: 24px;
+        }
+
+        header h1 { font-size: 1.4em; margin-bottom: 6px; }
+        header p { font-size: 0.9em; margin: 2px 0; }
+
+        .section { margin-bottom: 24px; }
+
+        .section h2 {
+            font-size: 1em;
+            border: 1px solid #000;
+            padding: 6px 12px;
+            margin-bottom: 10px;
+            background: #f5f5f5;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        td {
+            border: 1px solid #000;
+            padding: 6px 10px;
+            font-size: 0.9em;
+            width: 50%;
+        }
+
+        td a {
+            color: #000;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        td a:hover { text-decoration: underline; }
+
+        td span {
+            display: block;
+            font-size: 0.8em;
+            color: #444;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Laboratorio N°10</h1>
+        <p>IESTP Misioneros Monfortianos &nbsp;|&nbsp; Diseño Web CSS3 &nbsp;|&nbsp; 2026</p>
+        <p>Bloque de contenido y propiedades de Borde, Margen y Relleno</p>
+    </header>
+
+    <div class="section">
+        <h2>Ejemplos del Laboratorio (css07/)</h2>
+        <table>
+            <tr>
+                <td><a href="css07/pagina01.html">pagina01.html</a><span>border-radius único valor</span></td>
+                <td><a href="css07/pagina02.html">pagina02.html</a><span>border-radius 4 valores</span></td>
+            </tr>
+            <tr>
+                <td><a href="css07/pagina03.html">pagina03.html</a><span>border-radius por esquina</span></td>
+                <td><a href="css07/pagina04.html">pagina04.html</a><span>box-shadow exterior</span></td>
+            </tr>
+            <tr>
+                <td><a href="css07/pagina05.html">pagina05.html</a><span>box-shadow inset rojo</span></td>
+                <td><a href="css07/pagina06.html">pagina06.html</a><span>box-shadow doble</span></td>
+            </tr>
+            <tr>
+                <td><a href="css07/pagina07.html">pagina07.html</a><span>box-shadow rgba</span></td>
+                <td><a href="css07/pagina08.html">pagina08.html</a><span>text-shadow</span></td>
+            </tr>
+            <tr>
+                <td><a href="css07/pagina09.html">pagina09.html</a><span>@font-face Open Sans</span></td>
+                <td><a href="css07/pagina10.html">pagina10.html</a><span>Combinación de fuentes</span></td>
+            </tr>
+        </table>
+    </div>
+
+    <div class="section">
+        <h2>Pseudoclases :hover y :active</h2>
+        <table>
+            <tr>
+                <td><a href="css07/ejemplo01.html">ejemplo01.html</a><span>:hover en enlaces</span></td>
+                <td><a href="css07/ejemplo02.html">ejemplo02.html</a><span>:hover en p, h1, a</span></td>
+            </tr>
+            <tr>
+                <td><a href="css07/ejemplo03.html">ejemplo03.html</a><span>:link :visited :hover :active</span></td>
+                <td><a href="css07/ejemplo04.html">ejemplo04.html</a><span>Múltiples estilos hover</span></td>
+            </tr>
+            <tr>
+                <td><a href="css07/ejemplo05.html">ejemplo05.html</a><span>Tooltip con span+div</span></td>
+                <td><a href="css07/ejemplo06.html">ejemplo06.html</a><span>Menú desplegable hover</span></td>
+            </tr>
+            <tr>
+                <td><a href="css07/ejemplo07.html">ejemplo07.html</a><span>:active en enlaces</span></td>
+                <td><a href="css07/ejemplo08.html">ejemplo08.html</a><span>:active en botón</span></td>
+            </tr>
+            <tr>
+                <td><a href="css07/ejemplo09.html">ejemplo09.html</a><span>:active en p, h1, a</span></td>
+                <td><a href="css07/ejemplo10.html">ejemplo10.html</a><span>Estados de enlace</span></td>
+            </tr>
+            <tr>
+                <td><a href="css07/ejemplo11.html">ejemplo11.html</a><span>Estilos de enlace múltiple</span></td>
+                <td></td>
+            </tr>
+        </table>
+    </div>
+
+    <div class="section">
+        <h2>Ejercicios Resueltos y Propuestos</h2>
+        <table>
+            <tr>
+                <td><a href="botones/index.html">CASO 01</a><span>Botones interactivos</span></td>
+                <td><a href="botones/caso02.html">CASO 02</a><span>Diseño neumórfico CSS3</span></td>
+            </tr>
+            <tr>
+                <td><a href="navbar/index.html">CASO 03</a><span>Navbar vertical</span></td>
+                <td><a href="caso04/menuh.html">CASO 04</a><span>Navbar horizontal NAV</span></td>
+            </tr>
+            <tr>
+                <td><a href="caso05/tabla.html">CASO 05</a><span>Tabla bordes redondeados</span></td>
+                <td><a href="caso06/index.html">CASO 06</a><span>Divs desbordamiento</span></td>
+            </tr>
+            <tr>
+                <td><a href="caso07/index.html">CASO 07</a><span>Fuente Lato @import</span></td>
+                <td></td>
+            </tr>
+        </table>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,46 @@
+body, ul {
+    margin: 0px;
+    padding: 0px;
+    background-color: #CD5C5C;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    padding: 15px;
+}
+
+body h1 {
+    font-size: 1.2em;
+    font-weight: bold;
+    margin-bottom: 10px;
+    color: #000;
+}
+
+ul {
+    width: 187px;
+    list-style: none;
+    background-color: transparent;
+}
+
+.boton {
+    float: left;
+    width: 187px;
+    height: 32px;
+    background-color: blueviolet;
+    /* background-image: url(../img/sinActivar.png); */
+    border-radius: 10px;
+    margin: 8px;
+    text-align: center;
+    padding-top: 15px;
+    color: white;
+    text-decoration: none;
+    font-size: 0.85em;
+    font-weight: bold;
+    display: block;
+}
+
+.boton:hover {
+    background-color: #aa7ed4;
+    /* background-image: url(../img/activado.png); */
+    color: black;
+}
